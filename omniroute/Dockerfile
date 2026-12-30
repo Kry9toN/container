@@ -2,7 +2,7 @@ FROM diegosouzapw/omniroute:next-web
 
 USER root
 
-RUN apt-get update && apt-get install -y \
+RUN apt update && apt install -y \
     xvfb \
     x11vnc \
     && rm -rf /var/lib/apt/lists/*
