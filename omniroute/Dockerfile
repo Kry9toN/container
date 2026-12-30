@@ -2,10 +2,7 @@ FROM diegosouzapw/omniroute:next-web
 
 USER root
 
-RUN apt update && apt install -y \
-    xvfb \
-    x11vnc \
-    && rm -rf /var/lib/apt/lists/*
+RUN apk add --no-cache x11vnc
 
 COPY entrypoint.sh /usr/local/bin/entrypoint.sh
 RUN chmod +x /usr/local/bin/entrypoint.sh
